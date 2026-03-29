@@ -1,51 +1,98 @@
-# 👋 Hey there, I'm Kelvin Njeru
+# 👋 Hey, I'm Kelvin Njeru
 
-💻 **Full-Stack Developer | FinTech Enthusiast | Java & React Developer**  
-🚀 Building efficient, scalable, and user-friendly applications that make an impact.
+💻 **Backend FinTech Engineer in Training | Spring Boot | React | PostgreSQL**  
+🚀 Building scalable APIs, payment systems, and full-stack applications.
 
 ---
 
 ## 🧠 About Me
-- 🎯 Passionate about **software development** and **problem-solving**  
-- 💼 Skilled in **Java**, **React**, **Node.js**, and **PostgreSQL**  
-- 🤝 I love **collaborating** with others and working on innovative solutions  
-- 🌱 Currently exploring **FinTech** and **cloud technologies**  
-- ⚡ Fun fact: I enjoy clean, elegant code and debugging more than sleeping 😅
+I’m a software developer focused on building **real-world systems**, especially in the **fintech space**.
+
+- ⚙️ I build **secure backend APIs** using Spring Boot  
+- 💳 Interested in **payment systems (M-Pesa / fintech flows)**  
+- 🌐 I create **full-stack apps** with React + PostgreSQL  
+- 🧠 I enjoy solving complex problems and designing systems  
+- 🚀 Currently working on **event platforms, marketplaces, and fintech systems**
 
 ---
 
 ## 🛠️ Tech Stack
-**Languages:** Java, JavaScript (ES6+), C#, SQL  
-**Frontend:** React, HTML, CSS  
-**Backend:** Node.js, Express  
+
+**Languages:** Java, JavaScript, C#, SQL  
+**Backend:** Spring Boot, Node.js, Express  
+**Frontend:** React, Tailwind CSS  
 **Database:** PostgreSQL, MySQL  
-**Tools:** Git, Docker, VS Code, Render, Netlify, Vercel  
+**Tools:** Docker, Git, Render, Vercel, Firebase  
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Stack | Live Demo | Repo |
-|----------|--------------|--------|------------|------|
-| 🌐 **Okoa Net** | A Wi-Fi hotspot management system with user authentication and data plans. | Node.js, Express, PostgreSQL | [Live Site](https://okoa-net-fronted.onrender.com/) | [Frontend Repo](https://github.com/njerumuga/okoa-net-fronted) / [Backend Repo](https://github.com/njerumuga/okoa-net-backend) |
-| 🏬 **Unimart** | A university e-commerce platform where comrades can buy and sell products easily. | React, Node.js, Firebase | [Live Site](https://unimart-849a4.web.app/) | [Repo](https://github.com/njerumuga/unimart) |
-| 🌱 **Smart Farm** | A smart farming system that monitors temperature, humidity, soil pH, and rainfall conditions. | React, Node.js, Express, Sensors API | [Live Site](https://smart-farm-809fa.web.app/) | [Repo](https://github.com/njerumuga/smartfarm) |
-| 🏠 **MUST Connect** | A platform connecting students to available housing and community chat. | React, Node.js, PostgreSQL | [Live Site](https://mustconnect.netlify.app/) | [Frontend Repo](https://github.com/njerumuga/mustconnect-frontend) / [Database Repo](https://github.com/njerumuga/mustconnect-database) |
-| 📚 **Library Management System** | A Java-based system for managing book inventory and user records. | Java, MySQL | — | [Repo](https://github.com/njerumuga/ReubenMarambiiLibrarySystem) |
+### 💳 Nganya Experience Backend
+Spring Boot backend powering an event booking system with authentication and payment-ready architecture.
+
+- 🔐 JWT Authentication  
+- 🗄️ PostgreSQL + JPA  
+- ☁️ Cloudinary media handling  
+- 💰 M-Pesa (Daraja-ready integration)
+
+👉 [GitHub Repo](https://github.com/njerumuga/mpesanganyabackend)
+
+---
+
+### 🏦 Fintech App (Full Stack)
+A full-stack fintech application structured with separate frontend and backend services.
+
+- ⚙️ Backend + Frontend architecture  
+- 🐳 Dockerized development (docker-compose)  
+- 💡 Designed for scalable financial workflows  
+
+👉 [GitHub Repo](https://github.com/njerumuga/fintech-app-full)
+
+---
+
+### 🎟️ Nganya Experience (Frontend)
+Modern event discovery and booking platform.
+
+👉 Live: https://mpesanganyafronted.onrender.com/  
+👉 Repo: https://github.com/njerumuga/mpesanganyafronted  
+
+---
+
+### 🛒 UniMart / SokoHub
+Campus marketplace for buying and selling items with admin moderation.
+
+👉 Live: https://unimart-eight-dusky.vercel.app/  
+👉 Repo: https://github.com/njerumuga/unimart  
+
+---
+
+## 📦 Other Projects
+
+- 🌐 **Okoa Net** – Wi-Fi hotspot management system  
+- 🌱 **Smart Farm** – IoT-based farming monitoring system  
+- 🏠 **MUST Connect** – Student housing & community platform  
+- 📚 **Library Management System** – Java desktop system  
 
 ---
 
 ## 🌐 Portfolio
-Check out my live developer portfolio 👉  
-🎨 [https://portfolio-rh8tk4fsl-njerumugas-projects.vercel.app/](https://portfolio-rh8tk4fsl-njerumugas-projects.vercel.app/)
+👉 **Live Portfolio:**  
+https://portfolio-kohl-two-djs64imt32.vercel.app/
 
 ---
 
 ## 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kelvin%20Njeru-blue?logo=linkedin)](https://www.linkedin.com/in/njeru-kelvin-b6254b367/)  
-[![GitHub](https://img.shields.io/badge/GitHub-njerumuga-black?logo=github)](https://github.com/njerumuga)  
-[![Email](https://img.shields.io/badge/Email-knjeru13@gmail.com-red?logo=gmail)](mailto:knjeru13@gmail.com)
+
+- 💼 LinkedIn: https://www.linkedin.com/in/njeru-kelvin-b6254b367/  
+- 💻 GitHub: https://github.com/njerumuga  
+- 📧 Email: knjeru13@gmail.com  
 
 ---
 
-⭐ *"Always learning, always building — one line of code at a time."*  
+## ⚡ Personal Note
+I’m focused on becoming a **fintech backend engineer**, building systems that handle **real transactions, real users, and real impact**.
+
+---
+
+⭐ *"Build systems, not just apps."*
